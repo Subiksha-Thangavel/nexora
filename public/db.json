@@ -1,0 +1,6 @@
+{
+  "users": [
+    { "id": 1, "username": "admin", "email": "admin@university.edu", "password": "1234", "fullName": "Administrator" },
+    { "id": 2, "username": "sham", "email": "sham@university.edu", "password": "abcd", "fullName": "Sham Kumar" }
+  ]
+}
